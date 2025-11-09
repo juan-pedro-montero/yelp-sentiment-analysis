@@ -1,0 +1,17 @@
+# Manejo de Datos y Rendimiento
+pandas
+polars
+numpy
+
+# Conector de Base de Datos
+sqlalchemy
+psycopg2-binary
+
+# NLP y Machine Learning
+nltk
+scikit-learn
+
+# Visualización y Entorno
+matplotlib
+seaborn
+notebook

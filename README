@@ -1,0 +1,41 @@
+# NLP: Análisis de Sentimiento de Reseñas de Yelp
+
+Este proyecto construye un pipeline completo de ETL y NLP para predecir el sentimiento de los usuarios (Positivo, Negativo o Neutral) a partir de un dataset de 7 millones de reseñas.
+
+El desafío principal fue manejar el gran volumen de datos, lo que requirió construir un pipeline de datos eficiente y usar librerías de alto rendimiento.
+
+---
+
+### 1. Metodología
+
+El proyecto se ejecutó en cuatro fases principales:
+
+**1. ETL y Base de Datos:**
+* Se diseñó un esquema relacional para gestionar los complejos datos JSON.
+* Se construyó un pipeline ETL (Extract, Transform, Load) para procesar y cargar los datos en una base de datos **PostgreSQL**.
+
+**2. EDA de Alto Rendimiento:**
+* Se realizó el Análisis Exploratorio de Datos (EDA) usando la librería **Polars**, que superó significativamente a Pandas para este volumen de datos.
+
+**3. Preprocesamiento NLP e Ingeniería de Características:**
+* Limpieza y tokenización del texto (stopwords, puntuación, lematización).
+* Transformación del texto a features numéricas usando **TF-IDF**.
+
+**4. Modelado y Resultados:**
+* Se entrenó un clasificador **Naïve Bayes**.
+* El modelo se evaluó en su capacidad para clasificar el sentimiento en 3 clases distintas.
+
+---
+
+### 2. Resultados
+
+El modelo final alcanzó un **71% de precisión (accuracy)** en la tarea de predicción de 3 clases de sentimiento.
+
+---
+
+### 3. Cómo Usar
+
+**1. Dependencias:**
+Instala las librerías necesarias desde el archivo `requirements.txt`:
+```bash
+pip install -r requirements.txt
